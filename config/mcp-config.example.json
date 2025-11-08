@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/your/ObsidianVault"
+      ],
+      "description": "Obsidian Vault 文件系统访问"
+    },
+    "feishu-integration": {
+      "command": "node",
+      "args": ["./src/mcp-servers/feishu-server.js"],
+      "env": {
+        "FEISHU_APP_ID": "your-feishu-app-id",
+        "FEISHU_APP_SECRET": "your-feishu-app-secret",
+        "OBSIDIAN_VAULT_PATH": "/path/to/your/ObsidianVault",
+        "GPT_API_KEY": "your-gpt-api-key"
+      },
+      "description": "飞书文档集成服务"
+    }
+  }
+}
